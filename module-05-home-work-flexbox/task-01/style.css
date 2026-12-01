@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --magenta: hsl(300, 43%, 22%);
+  --pink: hsl(333, 80%, 67%);
+  --gray: hsl(303, 10%, 53%);
+  --light-gray: hsl(300, 24%, 96%);
+  --white: hsl(0, 0%, 100%);
+}
+
+body {
+  min-height: 100px;
+  font-family: "League Spartan", Arial, sans-serif;
+  background-color: var(--white);
+  color: var(--magenta);
+  background-image:
+    url("images/bg-pattern-top-desktop.svg"),
+    url("images/bg-pattern-bottom-desktop.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    top left,
+    bottom right;
+}
+
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 120px 0 100px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 70px;
+}
+
+.intro {
+  width: 445px;
+}
+
+.intro h1 {
+  max-width: 420px;
+  margin-bottom: 20px;
+  font-size: 56px;
+  line-height: 0.86;
+  letter-spacing: 2px;
+}
+
+.intro p {
+  max-width: 450px;
+  color: var(--gray);
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.ratings {
+  width: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.rating {
+  width: 445px;
+  height: 58px;
+  padding: 0 30px;
+  background-color: var(--light-gray);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.rating:nth-child(2) {
+  align-self: center;
+}
+
+.rating:nth-child(3) {
+  align-self: flex-end;
+}
+
+.stars {
+  display: flex;
+  gap: 8px;
+}
+
+.stars img {
+  width: 17px;
+  height: 16px;
+}
+
+.reviews {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.card {
+  width: 350px;
+  min-height: 235px;
+  padding: 40px 32px 32px;
+  background-color: var(--magenta);
+  color: var(--white);
+  border-radius: 8px;
+}
+
+.card:nth-child(2) {
+  margin-top: 16px;
+}
+
+.card:nth-child(3) {
+  margin-top: 32px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  margin-bottom: 27px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name {
+  margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.verified {
+  color: var(--pink);
+  font-size: 16px;
+}
+
+.quote {
+  font-size: 16px;
+  line-height: 1.38;
+  font-weight: 500;
+}
